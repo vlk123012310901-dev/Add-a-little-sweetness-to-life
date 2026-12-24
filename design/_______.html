@@ -1,0 +1,731 @@
+<!DOCTYPE html><html lang="zh-Hant"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>探索台灣甜點店 — 台灣甜點地圖</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="47cf3dc757900696===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#5F3323',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#7A4938',
+        'light-on-primary-container': '#FEBBA5',
+        'light-secondary': '#735850',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FCD8CD',
+        'light-on-secondary-container': '#5A4139',
+        'light-tertiary': '#0A4641',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#295E58',
+        'light-on-tertiary-container': '#A0D5CD',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF8F6',
+        'light-on-background': '#201A19',
+        'light-surface': '#FFF8F6',
+        'light-surface-dim': '#E3D8D5',
+        'light-surface-bright': '#FFF8F6',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FDF1EE',
+        'light-surface-container': '#F7EBE8',
+        'light-surface-container-high': '#F1E6E3',
+        'light-surface-container-highest': '#EBE0DD',
+        'light-on-surface': '#201A19',
+        'light-surface-variant': '#F3DED8',
+        'light-on-surface-variant': '#52443F',
+        'light-outline': '#84736E',
+        'light-outline-variant': '#D6C2BC',
+        'light-inverse-surface': '#352F2D',
+        'light-inverse-on-surface': '#FAEEEB',
+        'light-inverse-primary': '#F9B7A1',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#F9B7A1',
+        'dark-on-primary': '#4E2516',
+        'dark-primary-container': '#7A4938',
+        'dark-on-primary-container': '#FEBBA5',
+        'dark-secondary': '#E2BFB4',
+        'dark-on-secondary': '#412B24',
+        'dark-secondary-container': '#5A4139',
+        'dark-on-secondary-container': '#CFAEA3',
+        'dark-tertiary': '#9BD1C9',
+        'dark-on-tertiary': '#003732',
+        'dark-tertiary-container': '#295E58',
+        'dark-on-tertiary-container': '#A0D5CD',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#171211',
+        'dark-on-background': '#EBE0DD',
+        'dark-surface': '#171211',
+        'dark-surface-dim': '#171211',
+        'dark-surface-bright': '#3E3836',
+        'dark-surface-container-lowest': '#120D0C',
+        'dark-surface-container-low': '#201A19',
+        'dark-surface-container': '#241E1D',
+        'dark-surface-container-high': '#2F2927',
+        'dark-surface-container-highest': '#3A3332',
+        'dark-on-surface': '#EBE0DD',
+        'dark-surface-variant': '#52443F',
+        'dark-on-surface-variant': '#D6C2BC',
+        'dark-outline': '#9F8D87',
+        'dark-outline-variant': '#52443F',
+        'dark-inverse-surface': '#EBE0DD',
+        'dark-inverse-on-surface': '#352F2D',
+        'dark-inverse-primary': '#845240',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '14px',
+        'lg': '18px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '28px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Noto Serif TC"', 'sans-serif'],
+        'headline': ['"Noto Serif TC"', 'sans-serif'],
+        'title': ['"Noto Sans TC"', 'sans-serif'],
+        'body': ['"Noto Sans TC"', 'sans-serif'],
+        'label': ['"Noto Sans TC"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-sm': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700&amp;family=Noto+Serif+TC:wght@500;600;700&amp;family=Spline+Sans+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+  </style>
+</head>
+<body class="bg-light-background text-light-on-background font-body antialiased selection:bg-light-secondary-container selection:text-light-on-secondary-container">
+  <div class="min-h-screen max-w-md mx-auto bg-light-surface flex flex-col relative">
+
+    <!-- Top Search & Filter Header -->
+    <header class="px-page-margin pt-gutter-lg pb-gutter-md bg-light-surface space-y-gutter-md">
+      <!-- COMPONENT: searchbar-standard -->
+      <form id="dessert-search-form" data-component-id="searchbar-standard" data-component-type="searchbar" data-component-variant="standard" role="search" class="flex items-center w-full bg-light-surface-container-lowest rounded-full px-gutter-lg py-gutter-sm shadow-sm border border-light-outline-variant/30 focus-within:border-light-primary transition-colors duration-state-change">
+        <button type="submit" aria-label="搜尋甜點店" class="inline-flex items-center justify-center text-light-on-surface mr-gutter-sm shrink-0">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">search</span>
+        </button>
+        <input id="search-input" type="search" aria-label="搜尋台灣甜點店、區域或品項" placeholder="搜尋台北可麗露、台中舒芙蕾、台南布丁..." class="w-full bg-transparent border-0 p-0 font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:ring-0">
+      </form>
+
+      <!-- Region Filter Chips -->
+      <div class="flex items-center gap-gutter-sm overflow-x-auto no-scrollbar py-gutter-xs" role="group" aria-label="依台灣縣市篩選">
+        <button data-component-id="chip-filter-selected" data-component-type="chip" data-component-variant="filter" data-city="all" aria-pressed="true" type="button" class="city-chip shrink-0 inline-flex items-center justify-center px-gutter-lg py-gutter-xs rounded-full bg-light-primary text-light-on-primary transition-colors duration-state-change">
+          <span data-design-text-token="label-md" class="font-label text-label-md">全部地區</span>
+        </button>
+        <button data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" data-city="台北" aria-pressed="false" type="button" class="city-chip shrink-0 inline-flex items-center justify-center px-gutter-lg py-gutter-xs rounded-full bg-light-surface-container text-light-on-surface-variant transition-colors duration-state-change hover:bg-light-secondary-container hover:text-light-on-secondary-container">
+          <span data-design-text-token="label-md" class="font-label text-label-md">台北</span>
+        </button>
+        <button data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" data-city="台中" aria-pressed="false" type="button" class="city-chip shrink-0 inline-flex items-center justify-center px-gutter-lg py-gutter-xs rounded-full bg-light-surface-container text-light-on-surface-variant transition-colors duration-state-change hover:bg-light-secondary-container hover:text-light-on-secondary-container">
+          <span data-design-text-token="label-md" class="font-label text-label-md">台中</span>
+        </button>
+        <button data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" data-city="台南" aria-pressed="false" type="button" class="city-chip shrink-0 inline-flex items-center justify-center px-gutter-lg py-gutter-xs rounded-full bg-light-surface-container text-light-on-surface-variant transition-colors duration-state-change hover:bg-light-secondary-container hover:text-light-on-secondary-container">
+          <span data-design-text-token="label-md" class="font-label text-label-md">台南</span>
+        </button>
+      </div>
+
+      <!-- Flavor Filter Chips (Syncs with Map Pins) -->
+      <div class="flex items-center gap-gutter-sm overflow-x-auto no-scrollbar" role="group" aria-label="依想吃的口味在地圖篩選">
+        <button type="button" data-flavor="all" aria-pressed="true" class="map-flavor-chip shrink-0 inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-label-md" aria-hidden="true">restaurant_menu</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">全部口味</span>
+        </button>
+        <button type="button" data-flavor="咖啡酒香" aria-pressed="false" class="map-flavor-chip shrink-0 inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant/30 transition-colors duration-state-change hover:bg-light-secondary-container">
+          <span class="material-symbols-outlined text-label-md text-light-primary" aria-hidden="true">local_cafe</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">咖啡酒香</span>
+        </button>
+        <button type="button" data-flavor="茶韻抹茶" aria-pressed="false" class="map-flavor-chip shrink-0 inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant/30 transition-colors duration-state-change hover:bg-light-secondary-container">
+          <span class="material-symbols-outlined text-label-md text-light-tertiary" aria-hidden="true">eco</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">茶韻抹茶</span>
+        </button>
+        <button type="button" data-flavor="芋泥果香" aria-pressed="false" class="map-flavor-chip shrink-0 inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant/30 transition-colors duration-state-change hover:bg-light-secondary-container">
+          <span class="material-symbols-outlined text-label-md text-light-primary" aria-hidden="true">cake</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">芋泥果香</span>
+        </button>
+        <button type="button" data-flavor="香草焦糖" aria-pressed="false" class="map-flavor-chip shrink-0 inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant/30 transition-colors duration-state-change hover:bg-light-secondary-container">
+          <span class="material-symbols-outlined text-label-md text-light-primary" aria-hidden="true">icecream</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">香草焦糖</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Main Scrollable Content -->
+    <main class="flex-1 px-page-margin pb-24 space-y-section">
+
+      <!-- Interactive Flavor Map & Active Shop Preview -->
+      <section aria-labelledby="map-section-title" class="space-y-gutter-md">
+        <div class="flex items-baseline justify-between gap-gutter-sm">
+          <h1 id="map-section-title" data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface text-balance">
+            台灣甜點口味地圖
+          </h1>
+          <span id="visible-count" data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">
+            共 4 間店家
+          </span>
+        </div>
+
+        <!-- Map Canvas Container -->
+        <div class="relative w-full h-72 rounded-xl overflow-hidden bg-light-surface-container-low border border-light-outline-variant/40 shadow-sm">
+          <!-- Stylized Taiwan Street & River Map SVG -->
+          <svg viewBox="0 0 360 288" class="w-full h-full object-cover" aria-hidden="true">
+            <!-- Soft Park & District Blocks -->
+            <rect width="360" height="288" class="fill-light-surface-container-low"></rect>
+            <path d="M0 210 Q95 186 180 205 T360 192 L360 288 L0 288 Z" class="fill-light-secondary-container/40"></path>
+            <circle cx="285" cy="72" r="44" class="fill-light-tertiary-container/15"></circle>
+            <rect x="26" y="34" width="68" height="46" rx="10" class="fill-light-surface-container"></rect>
+            <rect x="112" y="28" width="84" height="52" rx="10" class="fill-light-surface-container"></rect>
+            <rect x="34" y="102" width="76" height="58" rx="10" class="fill-light-surface-container"></rect>
+            <rect x="132" y="108" width="90" height="52" rx="10" class="fill-light-surface-container"></rect>
+            <!-- Street Grid Lines -->
+            <path d="M0 88 L360 88 M0 166 L360 166 M102 0 L102 288 M218 0 L218 288" stroke="currentColor" stroke-width="4" class="text-light-surface-container-lowest" fill="none"></path>
+            <path d="M0 44 L220 44 M280 0 L280 288" stroke="currentColor" stroke-width="2" class="text-light-surface-container-lowest/80" fill="none"></path>
+          </svg>
+
+          <!-- Map Top-Right Control -->
+          <button id="reset-map-btn" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="重設地圖篩選" class="absolute top-gutter-md right-gutter-md z-10 inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-surface-container-lowest text-light-on-surface shadow-sm border border-light-outline-variant/30 transition-colors duration-state-change hover:bg-light-secondary-container">
+            <span class="material-symbols-outlined text-title-sm" aria-hidden="true">my_location</span>
+          </button>
+
+          <!-- Interactive Flavor Map Pins -->
+          <button type="button" data-shop-id="daan-tiramisu" data-flavor="咖啡酒香" aria-label="咖啡酒香，煦日珈琲室，台北大安，評分 4.9" style="left: 25%; top: 20%;" class="map-pin whitespace-nowrap absolute -translate-x-1/2 -translate-y-1/2 z-10 inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-primary text-light-on-primary shadow-sm transition-transform duration-state-change hover:scale-105">
+            <span class="material-symbols-outlined text-label-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">local_cafe</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm tabular-nums">咖啡酒香 4.9</span>
+          </button>
+
+          <button type="button" data-shop-id="taichung-souffle" data-flavor="芋泥果香" aria-label="芋泥果香，春嵐洋菓子，台中西區，評分 4.8" style="left: 60%; top: 38%;" class="map-pin whitespace-nowrap absolute -translate-x-1/2 -translate-y-1/2 z-10 inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest text-light-on-surface shadow-sm border border-light-outline-variant/40 transition-transform duration-state-change hover:scale-105">
+            <span class="material-symbols-outlined text-label-md text-light-primary" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">cake</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm tabular-nums">芋泥果香 4.8</span>
+          </button>
+
+          <button type="button" data-shop-id="tainan-pudding" data-flavor="香草焦糖" aria-label="香草焦糖，赤崁甜室，台南中西區，評分 4.9" style="left: 27%; top: 47%;" class="map-pin whitespace-nowrap absolute -translate-x-1/2 -translate-y-1/2 z-10 inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest text-light-on-surface shadow-sm border border-light-outline-variant/40 transition-transform duration-state-change hover:scale-105">
+            <span class="material-symbols-outlined text-label-md text-light-primary" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">icecream</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm tabular-nums">香草焦糖 4.9</span>
+          </button>
+
+          <button type="button" data-shop-id="zhongshan-matcha" data-flavor="茶韻抹茶" aria-label="茶韻抹茶，森山茶菓，台北中山，評分 4.7" style="left: 71%; top: 18%;" class="map-pin whitespace-nowrap absolute -translate-x-1/2 -translate-y-1/2 z-10 inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest text-light-on-surface shadow-sm border border-light-outline-variant/40 transition-transform duration-state-change hover:scale-105">
+            <span class="material-symbols-outlined text-label-md text-light-tertiary" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">eco</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm tabular-nums">茶韻抹茶 4.7</span>
+          </button>
+
+          <!-- Floating Selected Shop Mini-Card -->
+          <article id="map-active-card" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="absolute left-gutter-md right-gutter-md bottom-gutter-md z-10 bg-light-surface-container-lowest rounded-lg p-gutter-md shadow-sm border border-light-outline-variant/30 flex items-center gap-gutter-md">
+            <img id="active-card-img" src="https://lh3.googleusercontent.com/aida/ALJJyrBGQGeR6HfipOMxvzUG2tT4A5sJz9uEBV-P9YBzZQodxOfpnO6-otqfLa1EohBHs29nthJmU2L-KWFpRlVnPB8q6U0Ri_H2EJqjTDpMG6S-DO2eRE2cIk2wRIUH8VE3ZFjB2ZBtYpVerSW55vat8ii97PhxjBYpI2_J7fDFgpDyaYzTH6rM7FDLsguARhxvS38FDTfV10rzSWj3mJpR5IbPSdGGW16bLTYdnsnxrPOzytzljms2XckpHCaj0A" alt="煦日珈琲室招牌提拉米蘇" class="w-16 h-16 rounded-DEFAULT object-cover shrink-0" data-stitch-original-src="8c1707aa034bd088===../../images/shop_daan_tiramisu.jpg">
+            <div class="flex-1 min-w-0 space-y-gutter-xs">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <div class="flex items-center gap-gutter-xs min-w-0">
+                  <h2 id="active-card-title" data-design-text-token="title-sm" class="font-title text-title-sm text-light-on-surface">煦日珈琲室</h2>
+                  <span id="active-card-flavor" data-design-text-token="label-sm" class="font-label text-label-sm px-gutter-sm py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container shrink-0">咖啡酒香</span>
+                </div>
+                <span id="active-card-rating" data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary tabular-nums shrink-0">★ 4.9</span>
+              </div>
+              <p id="active-card-meta" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">台北大安 · 0.4 km · 營業至 19:30</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Category Thumbnails (Echoing Reference's 3-column strip) -->
+      <section aria-labelledby="categories-title" class="space-y-gutter-md">
+        <div class="flex items-baseline justify-between gap-gutter-sm">
+          <h2 id="categories-title" data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">
+            依甜點特色探索
+          </h2>
+          <button id="clear-category-btn" type="button" class="hidden font-label text-label-md text-light-primary hover:underline">
+            <span data-design-text-token="label-md">顯示全部</span>
+          </button>
+        </div>
+
+        <div class="grid grid-cols-3 gap-gutter-md items-stretch">
+          <button type="button" data-category="千層與提拉米蘇" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="category-card h-full bg-light-surface-container-lowest rounded-lg overflow-hidden shadow-sm border border-light-outline-variant/20 text-left transition-transform duration-state-change hover:-translate-y-0.5">
+            <div class="aspect-[4/3] w-full overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBdVS19UpXRRdGs7sRDH2jB_K3_AgSMEkVgrIcCDmd5Od0DWmo_t1Y3AiaQqnYWo1AEYiftJLJzgorYApBfVTYguemLHKV2wEVuNIrWijEnvx0OUaixDcoTwjCG-tWJxwudYsgdtf3whF76uJWLT75m8lC85QpvnGeUsKj7syoNk_Lig8TuYo2e2WSV5qfzFQcM3Txg4lWZKHZDOCrs0nAYBBoNyLIW5ZY5aZLCnbDPQIJdZFV3Bg" alt="台式芋泥千層蛋糕" class="w-full h-full object-cover" data-stitch-original-src="74536ab4f0f22c54===../../images/cat_taro_cake.jpg">
+            </div>
+            <div class="p-gutter-sm">
+              <span data-design-text-token="label-md" class="block font-label text-label-md text-light-on-surface">千層芋泥</span>
+            </div>
+          </button>
+
+          <button type="button" data-category="茶香與抹茶" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="category-card h-full bg-light-surface-container-lowest rounded-lg overflow-hidden shadow-sm border border-light-outline-variant/20 text-left transition-transform duration-state-change hover:-translate-y-0.5">
+            <div class="aspect-[4/3] w-full overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCnoEaRMaWTvZtszmQ_KE80S3705ry_uOyjNVuwPunvlx2yAe0E8VfgbpcOVIMXIlryHZ1vmkFqLrGpDohW7KjtV3-kxpqHt_Cdqzt_T-8JjolDHY8hSFFcLFUCUoAf-jIlxYH_KKADj1LTsgsRiwDleSyh_tPdTG_9If7QUqyP2vrti1Wy6uPgj5hp-tT3_o0-6BUyqW8BPJuZbO_-c93ZZCjUxbenJydZJYTIZjnpI4GyQHFCMQlrXA" alt="小山園抹茶生乳捲" class="w-full h-full object-cover" data-stitch-original-src="f100f5fbb8b89282===../../images/cat_matcha_roll.jpg">
+            </div>
+            <div class="p-gutter-sm">
+              <span data-design-text-token="label-md" class="block font-label text-label-md text-light-on-surface">茶韻抹茶</span>
+            </div>
+          </button>
+
+          <button type="button" data-category="法式烘焙與布丁" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="category-card h-full bg-light-surface-container-lowest rounded-lg overflow-hidden shadow-sm border border-light-outline-variant/20 text-left transition-transform duration-state-change hover:-translate-y-0.5">
+            <div class="aspect-[4/3] w-full overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBEfL0J2KJ3emDlzdYGDeo2Ak1sVWrWna_g2MdP4rHy0yrX9wy0XDWKcsl74-zlNiYtTOCO5JkMpW1wEyFri8WCkTZqhtPd0As7zASERv0kk1C7u30xFquqxI-MeFSkueOyLvwZ0Ae9xl3LpXCb7g0Uotxs37bLbaYTCJxgSulPiAaVmnkFXOn3J_0aMYLsAMdBFlqrlMQ0Fsh2MpBSTtXKvDMaT5K-u-tsPw6OVWbLlEo4Md0JfRTjZX3a" alt="手工焦糖可麗露" class="w-full h-full object-cover" data-stitch-original-src="3983eaa6eec28365===../../images/cat_canele_pastry.jpg">
+            </div>
+            <div class="p-gutter-sm">
+              <span data-design-text-token="label-md" class="block font-label text-label-md text-light-on-surface">可麗露布丁</span>
+            </div>
+          </button>
+        </div>
+      </section>
+
+      <!-- Popular Picks (2-column tall photo cards echoing Reference's "Best Sellers") -->
+      <section aria-labelledby="featured-title" class="space-y-gutter-md">
+        <h2 id="featured-title" data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">
+          編輯私藏必訪
+        </h2>
+
+        <div class="grid grid-cols-2 gap-gutter-md items-stretch">
+          <article data-shop-id="taichung-souffle" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="shop-highlight h-full bg-light-surface-container-lowest rounded-xl overflow-hidden shadow-sm border border-light-outline-variant/20 cursor-pointer transition-transform duration-state-change hover:-translate-y-0.5 flex flex-col">
+            <div class="aspect-[3/4] w-full overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBWRembv_aG_tMd1Vm2PnYDEHlWRk93xCpp5Yc2tvnkHpeIpXFh4HCM7fYcaskdABn2tIQp2Xpx7iZrry_k0vioSPvJqonYoPN-NpCvKpsIV6JgWqWFWn-y1XFvrZ2luu9nJcN_SkSGyMLR_2f2BDlyDUvr2AJ6XMosd8ydpxLTUU3hS7i1y3OQA-4-hcN1VEnZzXgsFa7bmx_wu8sdllc9T8AjkUfQtwa2hK9-_XHKsesEHxr9HE-c2KZWBtqJ" alt="春嵐洋菓子現烤舒芙蕾" class="w-full h-full object-cover" data-stitch-original-src="9b873e8b6984543f===../../images/shop_taichung_souffle.jpg">
+            </div>
+            <div class="p-gutter-md space-y-gutter-xs flex-1">
+              <div class="flex items-baseline justify-between gap-gutter-xs">
+                <h3 data-design-text-token="title-sm" class="font-title text-title-sm text-light-on-surface">春嵐洋菓子</h3>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary tabular-nums">4.8</span>
+              </div>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">台中西區 · 舒芙蕾</p>
+            </div>
+          </article>
+
+          <article data-shop-id="tainan-pudding" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="shop-highlight h-full bg-light-surface-container-lowest rounded-xl overflow-hidden shadow-sm border border-light-outline-variant/20 cursor-pointer transition-transform duration-state-change hover:-translate-y-0.5 flex flex-col">
+            <div class="aspect-[3/4] w-full overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCMO0O76GWiMq7Hri5Cff1aCpIixilJ_lhieFcIoLQPWBFnWKd1BmbXZLprLcQHADGop7pWnZzeQHpJoeuonI_Glc7zxWI8tYgeUVwNvGm4jgyzN6eFOOX0-Ff5ZLVqrMuoF1r-iO31BSRXFrO43WdjR2jLIACDKJyRUNHsJpebx1eeVLV4uw--IxJfl_ll-hFBYumq1EIKE3cOTNPIWGNu3aTjZ4lUxytvMzGKrg7su600rwZ9u0htzbQRejo" alt="赤崁甜室昭和焦糖布丁" class="w-full h-full object-cover" data-stitch-original-src="6c1bf2128a657dd0===../../images/shop_tainan_pudding.jpg">
+            </div>
+            <div class="p-gutter-md space-y-gutter-xs flex-1">
+              <div class="flex items-baseline justify-between gap-gutter-xs">
+                <h3 data-design-text-token="title-sm" class="font-title text-title-sm text-light-on-surface">赤崁甜室</h3>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary tabular-nums">4.9</span>
+              </div>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">台南中西區 · 焦糖布丁</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Synced Shop Directory List -->
+      <section aria-labelledby="list-title" class="space-y-gutter-md">
+        <h2 id="list-title" data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">
+          甜點店家清單
+        </h2>
+
+        <div id="shop-list" class="space-y-gutter-md">
+          <!-- Shop rows rendered via JS for clean map-list sync -->
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Bottom Navigation Bar (Echoing Reference's 4-item clean bar) -->
+    <nav aria-label="主要導覽" class="sticky bottom-0 z-30 bg-light-surface-container-lowest border-t border-light-outline-variant/30 px-gutter-lg py-gutter-sm">
+      <ul class="grid grid-cols-4 items-center">
+        <li>
+          <button type="button" data-nav="explore" class="nav-tab w-full flex flex-col items-center gap-gutter-xs py-gutter-xs text-light-primary">
+            <span class="material-symbols-outlined text-headline-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">explore</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">探索地圖</span>
+          </button>
+        </li>
+        <li>
+          <button type="button" data-nav="shops" class="nav-tab w-full flex flex-col items-center gap-gutter-xs py-gutter-xs text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-headline-md" aria-hidden="true">storefront</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">店家清單</span>
+          </button>
+        </li>
+        <li>
+          <button type="button" data-nav="saved" class="nav-tab w-full flex flex-col items-center gap-gutter-xs py-gutter-xs text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-headline-md" aria-hidden="true">bookmark</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">已收藏</span>
+          </button>
+        </li>
+        <li>
+          <button type="button" data-nav="more" class="nav-tab w-full flex flex-col items-center gap-gutter-xs py-gutter-xs text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-headline-md" aria-hidden="true">more_horiz</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">更多</span>
+          </button>
+        </li>
+      </ul>
+    </nav>
+  </div>
+
+  <script data-stitch-original-script="8c1707aa034bd088===../../images/shop_daan_tiramisu.jpg|||9b873e8b6984543f===../../images/shop_taichung_souffle.jpg|||6c1bf2128a657dd0===../../images/shop_tainan_pudding.jpg|||f100f5fbb8b89282===../../images/cat_matcha_roll.jpg">
+    (function () {
+      const SHOPS = [
+        {
+          id: 'daan-tiramisu',
+          name: '煦日珈琲室',
+          city: '台北',
+          district: '台北大安',
+          category: '千層與提拉米蘇',
+          flavor: '咖啡酒香',
+          signature: '義式微醺提拉米蘇、手沖單品',
+          rating: '4.9',
+          distance: '0.4 km',
+          hours: '營業至 19:30',
+          status: '營業中',
+          image: 'https://lh3.googleusercontent.com/aida/ALJJyrBGQGeR6HfipOMxvzUG2tT4A5sJz9uEBV-P9YBzZQodxOfpnO6-otqfLa1EohBHs29nthJmU2L-KWFpRlVnPB8q6U0Ri_H2EJqjTDpMG6S-DO2eRE2cIk2wRIUH8VE3ZFjB2ZBtYpVerSW55vat8ii97PhxjBYpI2_J7fDFgpDyaYzTH6rM7FDLsguARhxvS38FDTfV10rzSWj3mJpR5IbPSdGGW16bLTYdnsnxrPOzytzljms2XckpHCaj0A'
+        },
+        {
+          id: 'taichung-souffle',
+          name: '春嵐洋菓子',
+          city: '台中',
+          district: '台中西區',
+          category: '千層與提拉米蘇',
+          flavor: '芋泥果香',
+          signature: '現烤莓果舒芙蕾、大甲芋泥千層',
+          rating: '4.8',
+          distance: '0.6 km',
+          hours: '營業至 20:00',
+          status: '營業中',
+          image: 'https://lh3.googleusercontent.com/aida/ALJJyrBWRembv_aG_tMd1Vm2PnYDEHlWRk93xCpp5Yc2tvnkHpeIpXFh4HCM7fYcaskdABn2tIQp2Xpx7iZrry_k0vioSPvJqonYoPN-NpCvKpsIV6JgWqWFWn-y1XFvrZ2luu9nJcN_SkSGyMLR_2f2BDlyDUvr2AJ6XMosd8ydpxLTUU3hS7i1y3OQA-4-hcN1VEnZzXgsFa7bmx_wu8sdllc9T8AjkUfQtwa2hK9-_XHKsesEHxr9HE-c2KZWBtqJ'
+        },
+        {
+          id: 'tainan-pudding',
+          name: '赤崁甜室',
+          city: '台南',
+          district: '台南中西區',
+          category: '法式烘焙與布丁',
+          flavor: '香草焦糖',
+          signature: '昭和焦糖烤布丁、香草可麗露',
+          rating: '4.9',
+          distance: '1.1 km',
+          hours: '營業至 18:30',
+          status: '營業中',
+          image: 'https://lh3.googleusercontent.com/aida/ALJJyrCMO0O76GWiMq7Hri5Cff1aCpIixilJ_lhieFcIoLQPWBFnWKd1BmbXZLprLcQHADGop7pWnZzeQHpJoeuonI_Glc7zxWI8tYgeUVwNvGm4jgyzN6eFOOX0-Ff5ZLVqrMuoF1r-iO31BSRXFrO43WdjR2jLIACDKJyRUNHsJpebx1eeVLV4uw--IxJfl_ll-hFBYumq1EIKE3cOTNPIWGNu3aTjZ4lUxytvMzGKrg7su600rwZ9u0htzbQRejo'
+        },
+        {
+          id: 'zhongshan-matcha',
+          name: '森山茶菓',
+          city: '台北',
+          district: '台北中山',
+          category: '茶香與抹茶',
+          flavor: '茶韻抹茶',
+          signature: '小山園抹茶生乳捲、焙茶巴斯克',
+          rating: '4.7',
+          distance: '0.9 km',
+          hours: '營業至 21:00',
+          status: '營業中',
+          image: 'https://lh3.googleusercontent.com/aida/ALJJyrCnoEaRMaWTvZtszmQ_KE80S3705ry_uOyjNVuwPunvlx2yAe0E8VfgbpcOVIMXIlryHZ1vmkFqLrGpDohW7KjtV3-kxpqHt_Cdqzt_T-8JjolDHY8hSFFcLFUCUoAf-jIlxYH_KKADj1LTsgsRiwDleSyh_tPdTG_9If7QUqyP2vrti1Wy6uPgj5hp-tT3_o0-6BUyqW8BPJuZbO_-c93ZZCjUxbenJydZJYTIZjnpI4GyQHFCMQlrXA'
+        }
+      ];
+
+      let activeCity = 'all';
+      let activeCategory = 'all';
+      let activeFlavor = 'all';
+      let searchQuery = '';
+      let activeShopId = 'daan-tiramisu';
+      let savedIds = new Set(['daan-tiramisu']);
+      let showSavedOnly = false;
+
+      const shopListEl = document.getElementById('shop-list');
+      const visibleCountEl = document.getElementById('visible-count');
+      const searchInput = document.getElementById('search-input');
+      const clearCatBtn = document.getElementById('clear-category-btn');
+
+      function updateActiveMapCard(shop) {
+        if (!shop) return;
+        document.getElementById('active-card-img').src = shop.image;
+        document.getElementById('active-card-img').alt = shop.name + ' 招牌甜點';
+        document.getElementById('active-card-title').textContent = shop.name;
+        document.getElementById('active-card-flavor').textContent = shop.flavor;
+        document.getElementById('active-card-rating').textContent = '★ ' + shop.rating;
+        document.getElementById('active-card-meta').textContent = `${shop.district} · ${shop.distance} · ${shop.hours}`;
+
+        document.querySelectorAll('.map-pin').forEach((pin) => {
+          const isSelected = pin.dataset.shopId === shop.id;
+          const pinShop = SHOPS.find((s) => s.id === pin.dataset.shopId);
+          const matchesFlavor = activeFlavor === 'all' || (pinShop && pinShop.flavor === activeFlavor);
+          const matchesCity = activeCity === 'all' || (pinShop && pinShop.city === activeCity);
+          const isVisibleOnMap = matchesFlavor && matchesCity;
+
+          pin.classList.toggle('bg-light-primary', isSelected);
+          pin.classList.toggle('text-light-on-primary', isSelected);
+          pin.classList.toggle('bg-light-surface-container-lowest', !isSelected);
+          pin.classList.toggle('text-light-on-surface', !isSelected);
+          pin.classList.toggle('scale-105', isSelected);
+          pin.classList.toggle('opacity-25', !isVisibleOnMap);
+          pin.classList.toggle('pointer-events-none', !isVisibleOnMap);
+        });
+      }
+
+      function renderShops() {
+        const filtered = SHOPS.filter((s) => {
+          const matchCity = activeCity === 'all' || s.city === activeCity;
+          const matchCat = activeCategory === 'all' || s.category === activeCategory;
+          const matchFlavor = activeFlavor === 'all' || s.flavor === activeFlavor;
+          const matchSaved = !showSavedOnly || savedIds.has(s.id);
+          const q = searchQuery.trim().toLowerCase();
+          const matchSearch = !q ||
+            s.name.toLowerCase().includes(q) ||
+            s.district.toLowerCase().includes(q) ||
+            s.flavor.toLowerCase().includes(q) ||
+            s.signature.toLowerCase().includes(q);
+          return matchCity && matchCat && matchFlavor && matchSaved && matchSearch;
+        });
+
+        visibleCountEl.textContent = `共 ${filtered.length} 間店家`;
+
+        if (filtered.length === 0) {
+          shopListEl.innerHTML = `
+            <div class="bg-light-surface-container-low rounded-xl p-gutter-xl text-center space-y-gutter-sm">
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">目前沒有符合條件的甜點店</p>
+              <button id="reset-filters-inline" type="button" class="inline-flex items-center justify-center px-gutter-lg py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-label text-label-md">
+                顯示全部店家
+              </button>
+            </div>
+          `;
+          document.getElementById('reset-filters-inline').addEventListener('click', resetAllFilters);
+          updateActiveMapCard(SHOPS.find((s) => s.id === activeShopId));
+          return;
+        }
+
+        if (!filtered.some((s) => s.id === activeShopId)) {
+          activeShopId = filtered[0].id;
+        }
+        updateActiveMapCard(filtered.find((s) => s.id === activeShopId));
+
+        shopListEl.innerHTML = filtered.map((shop) => {
+          const isSelected = shop.id === activeShopId;
+          const isSaved = savedIds.has(shop.id);
+          return `
+            <article
+              data-shop-id="${shop.id}"
+              data-component-id="card-interactive-2"
+              data-component-type="card"
+              data-component-variant="interactive"
+              class="shop-list-card bg-light-surface-container-lowest rounded-xl p-gutter-md shadow-sm border ${isSelected ? 'border-light-primary' : 'border-light-outline-variant/20'} flex items-center gap-gutter-md transition-colors duration-state-change cursor-pointer"
+            >
+              <img src="${shop.image}" alt="${shop.name}" class="w-20 h-20 rounded-lg object-cover shrink-0" />
+              <div class="flex-1 min-w-0 space-y-gutter-xs">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <div class="flex items-center gap-gutter-xs flex-wrap min-w-0">
+                    <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">${shop.name}</h3>
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm px-gutter-sm py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container">${shop.flavor}</span>
+                  </div>
+                  <button
+                    type="button"
+                    data-save-id="${shop.id}"
+                    aria-label="${isSaved ? '取消收藏' : '收藏'} ${shop.name}"
+                    class="save-btn inline-flex items-center justify-center w-8 h-8 rounded-full bg-light-surface-container-low text-light-primary hover:bg-light-secondary-container transition-colors duration-state-change shrink-0"
+                  >
+                    <span class="material-symbols-outlined text-title-sm" style="font-variation-settings: 'FILL' ${isSaved ? 1 : 0};" aria-hidden="true">favorite</span>
+                  </button>
+                </div>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">${shop.signature}</p>
+                <div class="flex items-center justify-between gap-gutter-sm pt-gutter-xs">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-tertiary">${shop.status} · ${shop.district}</span>
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">★ ${shop.rating} · ${shop.distance}</span>
+                </div>
+              </div>
+            </article>
+          `;
+        }).join('');
+
+        shopListEl.querySelectorAll('.shop-list-card').forEach((card) => {
+          card.addEventListener('click', (e) => {
+            if (e.target.closest('.save-btn')) return;
+            activeShopId = card.dataset.shopId;
+            const found = SHOPS.find((s) => s.id === activeShopId);
+            updateActiveMapCard(found);
+            renderShops();
+          });
+        });
+
+        shopListEl.querySelectorAll('.save-btn').forEach((btn) => {
+          btn.addEventListener('click', (e) => {
+            e.stopPropagation();
+            const id = btn.dataset.saveId;
+            if (savedIds.has(id)) {
+              savedIds.delete(id);
+            } else {
+              savedIds.add(id);
+            }
+            renderShops();
+          });
+        });
+      }
+
+      function syncFlavorChips() {
+        document.querySelectorAll('.map-flavor-chip').forEach((chip) => {
+          const selected = chip.dataset.flavor === activeFlavor;
+          chip.setAttribute('aria-pressed', String(selected));
+          chip.classList.toggle('bg-light-secondary-container', selected);
+          chip.classList.toggle('text-light-on-secondary-container', selected);
+          chip.classList.toggle('bg-light-surface-container-lowest', !selected);
+          chip.classList.toggle('text-light-on-surface-variant', !selected);
+        });
+      }
+
+      function resetAllFilters() {
+        activeCity = 'all';
+        activeCategory = 'all';
+        activeFlavor = 'all';
+        searchQuery = '';
+        showSavedOnly = false;
+        searchInput.value = '';
+        clearCatBtn.classList.add('hidden');
+        document.querySelectorAll('.city-chip').forEach((c) => {
+          const isAll = c.dataset.city === 'all';
+          c.setAttribute('aria-pressed', String(isAll));
+          c.classList.toggle('bg-light-primary', isAll);
+          c.classList.toggle('text-light-on-primary', isAll);
+          c.classList.toggle('bg-light-surface-container', !isAll);
+          c.classList.toggle('text-light-on-surface-variant', !isAll);
+        });
+        syncFlavorChips();
+        renderShops();
+      }
+
+      document.querySelectorAll('.city-chip').forEach((chip) => {
+        chip.addEventListener('click', () => {
+          activeCity = chip.dataset.city;
+          document.querySelectorAll('.city-chip').forEach((c) => {
+            const selected = c === chip;
+            c.setAttribute('aria-pressed', String(selected));
+            c.classList.toggle('bg-light-primary', selected);
+            c.classList.toggle('text-light-on-primary', selected);
+            c.classList.toggle('bg-light-surface-container', !selected);
+            c.classList.toggle('text-light-on-surface-variant', !selected);
+          });
+          renderShops();
+        });
+      });
+
+      document.querySelectorAll('.map-flavor-chip').forEach((chip) => {
+        chip.addEventListener('click', () => {
+          activeFlavor = chip.dataset.flavor;
+          syncFlavorChips();
+          renderShops();
+        });
+      });
+
+      document.querySelectorAll('.category-card').forEach((card) => {
+        card.addEventListener('click', () => {
+          activeCategory = card.dataset.category;
+          clearCatBtn.classList.remove('hidden');
+          renderShops();
+        });
+      });
+
+      clearCatBtn.addEventListener('click', () => {
+        activeCategory = 'all';
+        clearCatBtn.classList.add('hidden');
+        renderShops();
+      });
+
+      document.querySelectorAll('.map-pin').forEach((pin) => {
+        pin.addEventListener('click', () => {
+          activeShopId = pin.dataset.shopId;
+          const found = SHOPS.find((s) => s.id === activeShopId);
+          updateActiveMapCard(found);
+          renderShops();
+        });
+      });
+
+      document.querySelectorAll('.shop-highlight').forEach((card) => {
+        card.addEventListener('click', () => {
+          activeShopId = card.dataset.shopId;
+          const found = SHOPS.find((s) => s.id === activeShopId);
+          updateActiveMapCard(found);
+          renderShops();
+          document.getElementById('map-section-title').scrollIntoView({ behavior: 'smooth', block: 'start' });
+        });
+      });
+
+      document.getElementById('reset-map-btn').addEventListener('click', resetAllFilters);
+
+      document.getElementById('dessert-search-form').addEventListener('submit', (e) => {
+        e.preventDefault();
+        searchQuery = searchInput.value;
+        renderShops();
+      });
+
+      searchInput.addEventListener('input', () => {
+        searchQuery = searchInput.value;
+        renderShops();
+      });
+
+      document.querySelectorAll('.nav-tab').forEach((tab) => {
+        tab.addEventListener('click', () => {
+          const mode = tab.dataset.nav;
+          showSavedOnly = mode === 'saved';
+          document.querySelectorAll('.nav-tab').forEach((t) => {
+            const active = t === tab;
+            t.classList.toggle('text-light-primary', active);
+            t.classList.toggle('text-light-on-surface-variant', !active);
+          });
+          if (mode === 'shops') {
+            document.getElementById('list-title').scrollIntoView({ behavior: 'smooth', block: 'start' });
+          } else if (mode === 'explore') {
+            document.getElementById('map-section-title').scrollIntoView({ behavior: 'smooth', block: 'start' });
+          }
+          renderShops();
+        });
+      });
+
+      renderShops();
+    })();
+  </script>
+
+
+</body></html>

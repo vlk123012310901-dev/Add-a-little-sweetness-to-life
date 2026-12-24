@@ -1,0 +1,6 @@
+{
+  "name": "台灣甜點地圖",
+  "description": "探索台灣各地特色甜點店的互動口味地圖，提供店家詳情、菜單篩選、真實評論與收藏清單。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

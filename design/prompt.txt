@@ -1,0 +1,1 @@
+依照所有stitch畫面做出可以運作的app，全部使用繁體中文，保留原本配色與版面配置。 You can hotlink images from the html
