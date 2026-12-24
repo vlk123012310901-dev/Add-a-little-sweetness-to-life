@@ -1,0 +1,63 @@
+name: Deploy React App to GitHub Pages
+
+on:
+  push:
+    branches:
+      - main
+  # 允許在 GitHub Actions 介面手動觸發部署
+  workflow_dispatch:
+
+# GitHub Pages 部署所需的最小權限
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# 同時僅執行一個部署流程，避免中斷正在進行的發佈
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    name: Build
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Setup GitHub Pages
+        id: pages
+        uses: actions/configure-pages@v5
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Type check and build
+        env:
+          # 自動配合 GitHub Pages 子路徑（例如 /<repo-name>/），自訂網域或 user site 則為 /
+          VITE_BASE_PATH: ${{ steps.pages.outputs.base_path || '/' }}
+        run: npm run build
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: ./dist
+
+  deploy:
+    name: Deploy
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
